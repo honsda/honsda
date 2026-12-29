@@ -7,10 +7,9 @@
 <img src="https://img.shields.io/badge/结晶度qq-informational"/>
 <img src="https://img.shields.io/badge/git结晶度qq-green"/>
 <br>
-<img src="https://img.shields.io/badge/jihadi-informational?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/jund-informational?style=for-the-badge"/>
 <br>
  <br>
 </div>
 hi there im hons
 <br>
-ꦏꦸꦭ ꦗꦼꦤꦼꦔꦺ ꦲꦺꦴꦤ꧀ꦱꦸꦢ ꧈ ꦱꦏ ꦮꦺꦠꦤ ꧈ ꦠꦤ꧀ꦱꦃ ꦔꦸꦂꦩꦠꦶ ꦧ꧀ꦲꦸꦩꦶ ꦗꦮ꧉
